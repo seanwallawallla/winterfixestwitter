@@ -15,7 +15,7 @@ Some of these optional advanced features include support for re-exporting / re-b
 thorough support for utilizing [imports](https://nodejs.org/api/packages.html#imports) / import conditions in a variety 
 of flexible ways.  
 
-# beeweb
+# videove3
 
 It is recommended to install `beeweb` as a developer dependency in `package.json` as follows:
 ```json
